@@ -183,3 +183,8 @@ h2{flex-wrap:nowrap;align-items:center}h2 .hic{align-self:center}
 h2 span{overflow-wrap:normal;word-break:normal}
 @media(max-width:374px){h2{font-size:22px}h2 .hic{width:44px;height:44px}}
 @media(max-width:340px){h2{font-size:19px;gap:8px}h2 .hic{width:40px;height:40px}}
+
+/* v5: school-prep with real text, head photo */
+.prepbox.real{background:#fff;border:0;border-left:8px solid #e0002b;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.prepbox p{font-size:18px}
+.dphoto{width:min(100%,320px);height:auto;display:block;border-radius:22px;object-fit:contain}
