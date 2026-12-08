@@ -67,3 +67,4 @@ footer{text-align:center;padding:20px;font-size:14px;opacity:.7}
 .lb img{max-width:96vw;max-height:84vh;object-fit:contain}.lb .c{color:#fff;margin-top:10px;font-weight:700;text-align:center}
 .lb button{position:absolute;border:0;background:rgba(255,255,255,.2);color:#fff;font-size:30px;width:48px;height:48px;border-radius:50%;cursor:pointer}.lb .x{top:14px;right:14px}.lb .p{left:12px;top:50%}.lb .n{right:12px;top:50%}
 .safety{background:#fff;border-radius:28px;padding:22px 26px;border-left:8px solid var(--teal)}
+@media(max-width:1000px){.tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tabs a{flex:0 0 auto;min-width:68px;padding:5px 8px}}
