@@ -1,19 +1,57 @@
-<!DOCTYPE html><html lang="kk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>«Ай Көркем» бөбекжай бақшасы · Шымкент</title><meta name="description" content="«Ай Көркем» бөбекжай бақшасы, Шымкент, Нұртас мкр., Таскескен көшесі 65"><meta name="robots" content="noindex"><link rel="icon" href="favicon.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=2"></head>
+<!DOCTYPE html><html lang="kk"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>«Ай Көркем» бөбекжай бақшасы · Шымкент</title><meta name="description" content="«Ай Көркем» бөбекжай бақшасы, Шымкент, Нұртас ш/а, Тасқескен к-сі, 65"><meta name="robots" content="noindex"><link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css?v=3"></head>
 <body>
-<header><a class="logo" href="#top"><img src="favicon.png" alt="" width="40" height="40"><span></span></a><nav id="nav"></nav><span id="lang"></span></header>
-<div class="tabs" id="tabs"></div>
+<header id="hdr">
+ <a class="logo" href="#top"><img src="favicon.png" alt="" width="44" height="44"><span class="lg"><b></b><small></small></span></a>
+ <nav id="nav" aria-label="menu"></nav>
+ <div class="hact">
+  <a class="hphone" href="tel:+77713854141"><i class="ic" data-ic="phone"></i><span>+7 771 385 41 41</span></a>
+  <a class="hwa" href="https://wa.me/77713854141" target="_blank" rel="noopener"><i class="ic" data-ic="wa"></i><span>WhatsApp</span></a>
+ </div>
+ <span id="lang"></span>
+ <button class="burger" id="burger" aria-label="menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span><span></span></button>
+</header>
+<div class="mmenu" id="mmenu"></div>
+
 <main id="top">
-<section class="hero"><div class="wrap"><div class="hcard"><img class="biglogo" src="img/logo.png" alt="Ай Көркем бөбекжай бақшасы" width="900" height="974"><span class="demo" data-t="demo"></span><h1 data-t="h1"></h1><p data-t="hsub"></p><a class="btn b1" href="#contacts" data-t="join"></a><a class="btn b2" href="#gallery" data-t="seePhoto"></a></div><div class="hphoto"><img src="img/building.jpg" alt="" width="1600" height="1200" fetchpriority="high"></div></div></section>
-<section id="about"><div class="wrap"><h2><i style="background:#d7f3ef">🏡</i><span data-t="about"></span></h2><p data-t="aboutP"></p><p data-t="aboutRooms"></p><ul class="rooms" id="rooms"></ul><p data-t="aboutEq"></p><p data-t="aboutYard"></p><ul class="stats"><li><b data-t="st1"></b><span data-t="st1l"></span></li><li><b data-t="st2"></b><span data-t="st2l"></span></li><li><b data-t="st3"></b><span data-t="st3l"></span></li></ul></div></section>
-<section id="director"><div class="wrap"><h2><i style="background:#e3e7fb">👩‍🏫</i><span data-t="dirT"></span></h2><div class="dir"><div class="dcard"><div class="av" id="av">Н</div><h3 id="dirname"></h3><span class="role" data-t="head"></span><small class="note" data-t="photoNote"></small></div><div><p data-t="dirIntro"></p></div></div></div></section>
-<section id="gallery"><div class="wrap"><h2><i style="background:#ffe0d8">📸</i><span data-t="gal"></span></h2><div class="gal" id="gal"></div><p class="note" id="galnote"></p></div></section>
-<section id="video"><div class="wrap"><h2><i style="background:#e3e7fb">🎬</i><span data-t="videoT"></span></h2><div class="vids" id="vids"></div><a class="igcard" id="igcard" target="_blank" rel="noopener"></a></div></section>
-<section id="safety"><div class="wrap"><h2><i style="background:#d7f3ef">🛡️</i><span data-t="safeT"></span></h2><div class="safety"><p data-t="safeP"></p></div></div></section>
-<section id="groups"><div class="wrap"><h2><i style="background:#fff1c9">🧸</i><span data-t="groups"></span></h2><p data-t="groupsP"></p><ul class="cards" id="grp"></ul><h3 data-t="sched"></h3><p data-t="schedP"></p><h3 data-t="food"></h3><p data-t="foodP"></p><h3 data-t="prices"></h3><div id="price"></div></div></section>
-<section id="clubs"><div class="wrap"><h2><i style="background:#e3e7fb">🎨</i><span data-t="clubsT"></span></h2><ul class="cards" id="clublist"></ul></div></section>
-<section id="docs"><div class="wrap"><h2><i style="background:#fff1c9">📁</i><span data-t="docs"></span></h2><ul class="docs" id="dcs"></ul><h3 data-t="req"></h3><div class="req" id="req"></div></div></section>
-<section id="contacts"><div class="wrap"><h2><i style="background:#ffe0d8">📞</i><span data-t="contacts"></span></h2><div class="cnt" id="cnt"></div></div></section>
-</main><footer id="foot"></footer>
+<section class="hero"><div class="wrap"><div class="hcard">
+ <img class="biglogo" src="img/logo.png" alt="Ай Көркем бөбекжай бақшасы" width="900" height="974">
+ <span class="demo" data-t="demo"></span>
+ <p class="eyebrow" data-t="eyebrow"></p>
+ <h1 data-t="h1"></h1>
+ <p class="lead" data-t="lead"></p>
+ <ul class="hmeta"><li><i class="ic" data-ic="kid"></i><span data-t="ageLine"></span></li><li><i class="ic" data-ic="pin"></i><span id="addrline"></span></li></ul>
+ <p class="orient"><b data-t="orientL"></b> <span id="orientv"></span></p>
+ <div class="hbtns"><a class="btn bcall" href="tel:+77713854141"><i class="ic" data-ic="phone"></i><span data-t="call"></span></a><a class="btn bwa" href="https://wa.me/77713854141" target="_blank" rel="noopener"><i class="ic" data-ic="wa"></i><span>WhatsApp</span></a></div>
+</div><div class="hphoto"><img src="img/building.jpg" alt="" width="1600" height="1200" fetchpriority="high"></div></div></section>
+
+<section id="adv"><div class="wrap"><h2><i class="hic" style="background:#fff1c9"><span class="ic" data-ic="star"></span></i><span data-t="advT"></span></h2><div class="adv" id="advbox"></div></div></section>
+
+<section id="about"><div class="wrap"><h2><i class="hic" style="background:#d7f3ef"><span class="ic" data-ic="home"></span></i><span data-t="about"></span></h2><p data-t="aboutP"></p><p data-t="aboutRooms"></p><ul class="rooms" id="rooms"></ul><p data-t="aboutEq"></p><p data-t="aboutYard"></p><ul class="stats"><li><b data-t="st1"></b><span data-t="st1l"></span></li><li><b data-t="st2"></b><span data-t="st2l"></span></li><li><b data-t="st3"></b><span data-t="st3l"></span></li></ul></div></section>
+
+<section id="clubs"><div class="wrap"><h2><i class="hic" style="background:#e3e7fb"><span class="ic" data-ic="palette"></span></i><span data-t="clubsT"></span></h2><div class="clubs" id="clublist"></div></div></section>
+
+<section id="prep"><div class="wrap"><h2><i class="hic" style="background:#ffe0d8"><span class="ic" data-ic="cap"></span></i><span data-t="prepT"></span></h2><div class="prepbox" id="prepbox"></div></div></section>
+
+<section id="mission"><div class="wrap"><div class="mission"><i class="hic big" style="background:#fff"><span class="ic" data-ic="heart"></span></i><h2 data-t="missionT"></h2><p data-t="missionP"></p></div></div></section>
+
+<section id="why"><div class="wrap"><h2><i class="hic" style="background:#d7f3ef"><span class="ic" data-ic="check"></span></i><span data-t="whyT"></span></h2><ul class="why" id="whylist"></ul></div></section>
+
+<section id="director"><div class="wrap"><h2><i class="hic" style="background:#e3e7fb"><span class="ic" data-ic="person"></span></i><span data-t="dirT"></span></h2><div class="dir"><div class="dcard"><div class="av" id="av">Н</div><h3 id="dirname"></h3><span class="role" data-t="head"></span><small class="note" data-t="photoNote"></small></div><div><p data-t="dirIntro"></p></div></div></div></section>
+
+<section id="gallery"><div class="wrap"><h2><i class="hic" style="background:#ffe0d8"><span class="ic" data-ic="photo"></span></i><span data-t="gal"></span></h2><div class="gal" id="gal"></div><p class="note" id="galnote"></p></div></section>
+
+<section id="video"><div class="wrap"><h2><i class="hic" style="background:#e3e7fb"><span class="ic" data-ic="video"></span></i><span data-t="videoT"></span></h2><div class="vids" id="vids"></div><a class="igcard" id="igcard" target="_blank" rel="noopener"></a></div></section>
+
+<section id="safety"><div class="wrap"><h2><i class="hic" style="background:#d7f3ef"><span class="ic" data-ic="shield"></span></i><span data-t="safeT"></span></h2><div class="safety"><p data-t="safeP"></p></div></div></section>
+
+<section id="groups"><div class="wrap"><h2><i class="hic" style="background:#fff1c9"><span class="ic" data-ic="kid"></span></i><span data-t="groups"></span></h2><p data-t="groupsP"></p><ul class="cards" id="grp"></ul><h3 data-t="sched"></h3><p data-t="schedP"></p><h3 data-t="food"></h3><p data-t="foodP"></p><h3 data-t="prices"></h3><div id="price"></div></div></section>
+
+<section id="docs"><div class="wrap"><h2><i class="hic" style="background:#fff1c9"><span class="ic" data-ic="doc"></span></i><span data-t="docs"></span></h2><ul class="docs" id="dcs"></ul><h3 data-t="req"></h3><div class="req" id="req"></div></div></section>
+
+<section id="contacts"><div class="wrap"><h2><i class="hic" style="background:#ffe0d8"><span class="ic" data-ic="phone"></span></i><span data-t="contacts"></span></h2><div class="cgrid"><div class="cnt" id="cnt"></div><div class="mapbox"><iframe id="mapf" title="Карта" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D0%A8%D1%8B%D0%BC%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%A2%D0%B0%D1%81%D0%BA%D0%B5%D1%81%D0%BA%D0%B5%D0%BD%2065&amp;z=16&amp;output=embed"></iframe><a class="maplink" id="maplink" target="_blank" rel="noopener"></a></div></div></div></section>
+</main>
+<footer id="foot"></footer>
+<div class="mbar" id="mbar"><a class="mb call" href="tel:+77713854141"><i class="ic" data-ic="phone"></i><span data-t="call"></span></a><a class="mb wa" href="https://wa.me/77713854141" target="_blank" rel="noopener"><i class="ic" data-ic="wa"></i><span>WhatsApp</span></a></div>
 <div class="lb" id="lb"><button class="x" aria-label="close">×</button><button class="p">‹</button><button class="n">›</button><img alt=""><span class="c"></span></div>
-<script src="app.js?v=1"></script></body></html>
+<script src="app.js?v=3"></script></body></html>
