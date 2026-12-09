@@ -159,7 +159,7 @@ function draw(){
  document.querySelectorAll('.logo .lg b').forEach(e=>e.textContent=t('brand'));
  document.querySelectorAll('.logo .lg small').forEach(e=>e.textContent=t('brandSub'));
  $('addrline').textContent=t('addrDisp');
- $('orientv').innerHTML=ph(t('orientPh'));
+ 
  // преимущества
  $('advbox').innerHTML=ADV.map(a=>{
   const isQ=a.flag&&!feat(a.flag).show;
@@ -181,7 +181,7 @@ function draw(){
  $('price').innerHTML=`<p class="pricev">${t('priceV')}</p>`;
  $('dcs').innerHTML=['d1','d2','d3'].map(k=>`<li><b>${t(k)}</b><small>${t(k+'s')}</small></li>`).join('');
  $('req').innerHTML='<dl>'+T.rq.map(r=>`<dt>${r[L]}</dt><dd>${/^\[/.test(r[2+L])?ph(r[2+L]):r[2+L]}</dd>`).join('')+'</dl>';
- $('cnt').innerHTML=`<dl><dt>${t('cPhone')}</dt><dd><a href="tel:${TEL}">${TELD}</a></dd><dt>${t('cWa')}</dt><dd><a href="${WA}" target="_blank" rel="noopener">${TELD}</a></dd><dt>Instagram</dt><dd><a href="${IG}" target="_blank" rel="noopener">@sadik_aikorkem.nurtas</a></dd><dt>${t('cAddr')}</dt><dd>${t('addrDisp')}</dd><dt>${t('orientL').replace(':','')}</dt><dd>${ph(t('orientPh'))}</dd><dt>${t('cHours')}</dt><dd>${t('hoursDisp')}</dd></dl><a class="btn bwa" href="${WA}" target="_blank" rel="noopener"><i class="ic">${ICONS.wa}</i>WhatsApp</a><a class="btn b2" href="${MAP}" target="_blank" rel="noopener">${t('map')}</a>`;
+ $('cnt').innerHTML=`<dl><dt>${t('cPhone')}</dt><dd><a href="tel:${TEL}">${TELD}</a></dd><dt>${t('cWa')}</dt><dd><a href="${WA}" target="_blank" rel="noopener">${TELD}</a></dd><dt>Instagram</dt><dd><a href="${IG}" target="_blank" rel="noopener">@sadik_aikorkem.nurtas</a></dd><dt>${t('cAddr')}</dt><dd>${t('addrDisp')}</dd><dt>${t('cHours')}</dt><dd>${t('hoursDisp')}</dd></dl><a class="btn bwa" href="${WA}" target="_blank" rel="noopener"><i class="ic">${ICONS.wa}</i>WhatsApp</a><a class="btn b2" href="${MAP}" target="_blank" rel="noopener">${t('map')}</a>`;
  $('maplink').href=MAP;$('maplink').textContent=t('map');
  $('foot').innerHTML=t('foot')+' · <a href="'+IG+'" target="_blank" rel="noopener">📷 @sadik_aikorkem.nurtas</a>';
  document.documentElement.lang=L?'ru':'kk';
